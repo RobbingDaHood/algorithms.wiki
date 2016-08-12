@@ -1,4 +1,4 @@
-Amount of players: 4.0 resulted in 3 Games.
+Amount of players: 4.0 resulted in 3 Games. \n
 Amount of players: 5.0 resulted in 5 Games.
 Amount of players: 6.0 resulted in 7 Games.
 Amount of players: 7.0 resulted in 10 Games.
