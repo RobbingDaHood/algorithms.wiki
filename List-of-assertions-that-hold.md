@@ -9,3 +9,6 @@ https://docs.google.com/document/d/1O09Dt8qXvPUpd4_PZTcr41gURfnjlDX0RWcmRk3E0zg/
 
 * At the end of the cycle all players were in #cycle or #cycle-1 or #cycle-2 pairs. 
 * At the end of the cycle no player played with the same player twice. 
+
+After Sequence modifing: 
+All players were in #cycle or #cycle-1 or #cycle-2 pairs. 
