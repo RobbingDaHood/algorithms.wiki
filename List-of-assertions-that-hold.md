@@ -1,3 +1,7 @@
+
+Current result: 
+https://docs.google.com/document/d/1O09Dt8qXvPUpd4_PZTcr41gURfnjlDX0RWcmRk3E0zg/edit?usp=sharing
+
 * At the end of the tournament all players were in #players - 1 pairs. 
 * At the end of the tournament no player played with the same player twice. 
 
