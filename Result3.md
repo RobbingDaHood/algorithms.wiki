@@ -1,6 +1,6 @@
 * Amount of players: 4.0 resulted in 3 Games. At sequence length 2 games:
-* GameIndex(maxValue): 2(0),  
-* Distance(Count): 0.0(2),  
+* GameIndex(maxValue): 2(0),
+* Distance(Count): 0.0(2),
 * GameIndex:LastSequenceOfThisLength, 0:2    
 
 * Amount of players: 5.0 resulted in 5 Games. At sequence length 2 games:
